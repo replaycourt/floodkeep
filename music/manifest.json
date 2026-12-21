@@ -1,5 +1,120 @@
 {
   "version": 1,
-  "credit": null,
-  "tracks": {}
+  "credit": "Made with ElevenMusic",
+  "tracks": {
+    "title": {
+      "file": "title.ogg",
+      "alt": "title.m4a",
+      "seconds": 64.544,
+      "loop": true,
+      "loopStart": 2.222271,
+      "loopEnd": 64.443771,
+      "bpm": 108,
+      "gain": 0,
+      "tonic": "G",
+      "lufs": -16,
+      "peak": -3.7
+    },
+    "dawn.plan": {
+      "file": "dawn.plan.ogg",
+      "alt": "dawn.plan.m4a",
+      "seconds": 62.239,
+      "loop": true,
+      "loopStart": 2.142896,
+      "loopEnd": 62.139188,
+      "bpm": 112.01,
+      "gain": 0,
+      "tonic": "D",
+      "lufs": -17.3,
+      "peak": -1.9
+    },
+    "dawn.flood": {
+      "file": "dawn.flood.ogg",
+      "alt": "dawn.flood.m4a",
+      "seconds": 66.533,
+      "loop": true,
+      "loopStart": 6.428958,
+      "loopEnd": 66.432521,
+      "bpm": 111.99,
+      "gain": 2,
+      "tonic": "D",
+      "lufs": -17.5,
+      "peak": -1.8
+    },
+    "noon.plan": {
+      "file": "noon.plan.ogg",
+      "alt": "noon.plan.m4a",
+      "seconds": 58.095,
+      "loop": true,
+      "loopStart": 2,
+      "loopEnd": 57.995083,
+      "bpm": 120.01,
+      "gain": 0,
+      "tonic": "A",
+      "lufs": -16,
+      "peak": -2.8
+    },
+    "sunset.plan": {
+      "file": "sunset.plan.ogg",
+      "alt": "sunset.plan.m4a",
+      "seconds": 58.925,
+      "loop": true,
+      "loopStart": 2.353083,
+      "loopEnd": 58.824813,
+      "bpm": 102,
+      "gain": 0,
+      "tonic": "F",
+      "lufs": -17.2,
+      "peak": -1.5
+    },
+    "sunset.flood": {
+      "file": "sunset.flood.ogg",
+      "alt": "sunset.flood.m4a",
+      "seconds": 49.513,
+      "loop": true,
+      "loopStart": 2.352854,
+      "loopEnd": 49.413479,
+      "bpm": 102,
+      "gain": 2,
+      "tonic": "F",
+      "lufs": -18,
+      "peak": -1.5
+    },
+    "moon.plan": {
+      "file": "moon.plan.ogg",
+      "alt": "moon.plan.m4a",
+      "seconds": 62.598,
+      "loop": true,
+      "loopStart": 2.500063,
+      "loopEnd": 62.497708,
+      "bpm": 96,
+      "gain": 0,
+      "tonic": "C",
+      "lufs": -16,
+      "peak": -2.4
+    },
+    "moon.flood": {
+      "file": "moon.flood.ogg",
+      "alt": "moon.flood.m4a",
+      "seconds": 32.598,
+      "loop": true,
+      "loopStart": 2.500104,
+      "loopEnd": 32.497979,
+      "bpm": 96.01,
+      "gain": 2,
+      "tonic": "C",
+      "lufs": -16.4,
+      "peak": -2.2
+    },
+    "result": {
+      "file": "result.ogg",
+      "alt": "result.m4a",
+      "seconds": 6,
+      "loop": false,
+      "gain": -3,
+      "tonic": "D",
+      "lufs": -20.9,
+      "peak": -1.6
+    }
+  }
 }

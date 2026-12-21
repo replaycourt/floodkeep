@@ -1,61 +1,61 @@
 {
   "version": 1,
-  "voice": "Kokoro TTS (Kokoro-82M v1.0, Apache-2.0) · voice af_bella · speed 0.75",
+  "voice": "ElevenLabs · voice Matilda · eleven_multilingual_v2",
   "lines": {
     "arrive": {
       "file": "arrive.ogg",
       "alt": "arrive.m4a",
-      "seconds": 11.23,
-      "lufs": -16,
-      "peak": -1.9
+      "seconds": 9.41,
+      "lufs": -16.1,
+      "peak": -1.7
     },
     "bottle": {
       "file": "bottle.ogg",
       "alt": "bottle.m4a",
-      "seconds": 9.43,
-      "lufs": -16,
-      "peak": -1.9
+      "seconds": 7.41,
+      "lufs": -16.1,
+      "peak": -1.8
     },
     "first-fail": {
       "file": "first-fail.ogg",
       "alt": "first-fail.m4a",
-      "seconds": 6.6,
+      "seconds": 4.91,
       "lufs": -16,
-      "peak": -1.9
+      "peak": -1.6
     },
     "shallows": {
       "file": "shallows.ogg",
       "alt": "shallows.m4a",
-      "seconds": 7.6,
-      "lufs": -16.1,
-      "peak": -2
+      "seconds": 6.12,
+      "lufs": -16,
+      "peak": -1.8
     },
     "cuts": {
       "file": "cuts.ogg",
       "alt": "cuts.m4a",
-      "seconds": 10.54,
+      "seconds": 7.84,
       "lufs": -16.1,
-      "peak": -2.1
+      "peak": -1.7
     },
     "sluices": {
       "file": "sluices.ogg",
       "alt": "sluices.m4a",
-      "seconds": 10.45,
+      "seconds": 7.59,
       "lufs": -16,
-      "peak": -2.2
+      "peak": -1.9
     },
     "twin-arrive": {
       "file": "twin-arrive.ogg",
       "alt": "twin-arrive.m4a",
-      "seconds": 9.05,
-      "lufs": -16,
-      "peak": -2
+      "seconds": 6.25,
+      "lufs": -16.1,
+      "peak": -1.9
     },
     "twin": {
       "file": "twin.ogg",
       "alt": "twin.m4a",
-      "seconds": 10.55,
-      "lufs": -16,
+      "seconds": 7.7,
+      "lufs": -16.1,
       "peak": -1.6
     }
   }

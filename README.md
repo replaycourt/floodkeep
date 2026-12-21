@@ -9,11 +9,6 @@ This repository holds the built **Chroma edition** of Floodkeep (Chroma Awards S
 The game first appeared in the OpenGame Game Jam #1. It runs fully in the browser: no sign-in, no ads, no tracking;
 progress and settings stay in your browser's local storage.
 
-## How it was made
+## Credits
 
-One person set the direction; a team of Claude Code agents wrote the code; an exact solver proves all 32 islands;
-headless browsers play the whole campaign before each release. The islands, water, villagers and creatures are drawn
-by code. Grandmother's voice lines were generated offline with Kokoro TTS (Apache-2.0). The game itself shows the
-details under **How it was made**.
-
-Built with three.js (MIT) and Vite. Fonts under the SIL Open Font License.
+Music: Made with ElevenMusic. Voice: ElevenLabs. three.js (MIT License). Manrope (SIL Open Font License 1.1).
